@@ -1,0 +1,43 @@
+:root {
+  --bg-primary: hsl(40 30% 97%);
+  --bg-secondary: hsl(40 42% 99%);
+  --bg-tertiary: hsl(38 24% 93%);
+  --bg-elevated: hsl(40 42% 99%);
+  --bg-overlay: hsl(30 20% 8% / 0.35);
+
+  --text-primary: hsl(28 14% 15%);
+  --text-secondary: hsl(30 8% 40%);
+  --text-tertiary: hsl(30 8% 56%);
+  --text-inverse: hsl(40 50% 98%);
+  --text-link: var(--accent-cta-strong);
+
+  --border-primary: hsl(38 18% 88%);
+  --border-secondary: hsl(38 14% 80%);
+  --border-focus: hsl(38 92% 47%);
+
+  --accent: hsl(163 45% 26%);
+  --accent-hover: hsl(163 50% 21%);
+  --accent-soft: hsl(162 40% 93%);
+  --accent-soft-hover: hsl(161 38% 87%);
+
+  --accent-cta: hsl(38 92% 47%);
+  --accent-cta-hover: hsl(36 94% 42%);
+  --accent-cta-ink: hsl(30 45% 12%);
+  --accent-cta-soft: hsl(40 90% 92%);
+  --accent-cta-strong: hsl(32 95% 40%);
+
+  --success: hsl(152 60% 34%);
+  --success-bg: hsl(152 55% 91%);
+  --warning: hsl(34 92% 44%);
+  --warning-bg: hsl(38 90% 92%);
+  --error: hsl(0 65% 46%);
+  --error-bg: hsl(0 70% 94%);
+  --info: hsl(210 80% 46%);
+  --info-bg: hsl(210 70% 93%);
+
+  --chart-1: hsl(163 45% 30%);
+  --chart-2: hsl(38 92% 47%);
+  --chart-3: hsl(210 60% 48%);
+  --chart-4: hsl(270 45% 52%);
+  --chart-5: hsl(0 60% 50%);
+}
