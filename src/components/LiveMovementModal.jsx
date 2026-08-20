@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { X, Activity } from 'lucide-react'
-import { useLivestockStore, movementTypes } from '../store/livestockStore'
+import { useLivestockStore, movementTypes } from '../store/liveStockStore'
 import { batchImage } from '../lib/productImages'
 
 export default function LiveMovementModal({ open, onClose, batch }) {

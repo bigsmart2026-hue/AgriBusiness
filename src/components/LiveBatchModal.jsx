@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { X, Plus } from 'lucide-react'
-import { useLivestockStore, speciesOptions } from '../store/livestockStore'
+import { useLivestockStore, speciesOptions } from '../store/liveStockStore'
 
 export default function LiveBatchModal({ open, onClose }) {
   const createBatch = useLivestockStore((s) => s.createBatch)

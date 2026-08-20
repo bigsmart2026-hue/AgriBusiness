@@ -1,7 +1,7 @@
 import { create } from 'zustand'
 import { Syringe, Pill, HeartPulse, HeartHandshake, Microscope, ClipboardCheck } from 'lucide-react'
 import { persist } from 'zustand/middleware'
-import { useLivestockStore } from './livestockStore'
+import { useLivestockStore } from './liveStockStore'
 
 export const useHealthStore = create(
   persist(
